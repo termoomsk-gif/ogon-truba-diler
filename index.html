@@ -525,6 +525,30 @@ function shareProdLink(title, btn){
   }
   prompt('Ссылка на товар:', full);
 }
+/* Кнопки MAX и Авито для карточки товара.
+   MAX: на телефоне — штатная ссылка :share (открывает экран «Отправить в MAX»),
+        на компьютере ссылку :share понимает только клиент MAX (в браузере 404),
+        поэтому копируем текст и открываем веб-клиент.
+   Авито: своей ссылки-шеринга не имеет — копируем текст и открываем веб-чаты. */
+function shareProdToMessenger(title, куда, btn){
+  const href = PAGES[title];
+  if(!href) return;
+  const текст = title + '. ' + prodUrl(title);
+  const было = btn.textContent;
+  const сказали = (т)=>{ btn.textContent = т; setTimeout(()=>btn.textContent=было, 2200); };
+  const скопировать = ()=>{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(текст).then(()=>сказали('Скопировано ✓'),
+        ()=>prompt('Скопируйте текст:', текст));
+    } else { prompt('Скопируйте текст:', текст); }
+  };
+  if(куда==='max'){
+    const мобильный = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+    if(мобильный){ window.open('https://max.ru/:share?text='+encodeURIComponent(текст), '_blank'); return; }
+    скопировать(); window.open('https://web.max.ru/', '_blank'); return;
+  }
+  скопировать(); window.open('https://www.avito.ru/profile/messenger', '_blank');
+}
 
 /* ---- render category cards (top) ---- */
 function renderCats(){
@@ -637,6 +661,8 @@ function openProd(title){
         <button class="btn small ghost" onclick="copyProdLink('${p.title.replace(/'/g,"\\'")}', this)">Копировать</button>
         <a class="btn small ghost" href="https://t.me/share/url?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener">✈️ Telegram</a>
         <a class="btn small ghost" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn small ghost" onclick="shareProdToMessenger('${p.title.replace(/'/g,"\\'")}', 'max', this)">💬 MAX</button>
+        <button class="btn small ghost" onclick="shareProdToMessenger('${p.title.replace(/'/g,"\\'")}', 'avito', this)">🅰 Авито</button>
       </div>
     </div>` : '';
   $('#modal').innerHTML=`

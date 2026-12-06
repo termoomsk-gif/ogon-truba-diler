@@ -109,6 +109,8 @@
   .sharebox .url{display:block;margin-top:12px;font-size:13px;color:var(--accent2);word-break:break-all}
   .btn.tg{background:#2aabee;color:#fff}
   .btn.wa{background:#25d366;color:#fff}
+  .btn.max{background:#5b6cff;color:#fff}
+  .btn.avito{background:#ff6163;color:#fff}
   .note{color:var(--muted);font-size:13px;margin-top:16px}
   .siblings{margin-top:28px}
   .siblings a{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:10px;
@@ -174,6 +176,8 @@
       <button class="btn primary" onclick="поделиться(this)">📤 Поделиться ссылкой</button>
       <a class="btn tg" href="https://t.me/share/url?url=https%3A%2F%2Ftermoomsk-gif.github.io%2Fogon-truba-diler%2Ftovar%2Fak-100-e.html&text=%D0%90%D0%9A-100%20%28%D1%8D%29%20%E2%80%94%20174%20700%20%E2%82%BD" target="_blank" rel="noopener">✈️ Telegram</a>
       <a class="btn wa" href="https://wa.me/?text=%D0%90%D0%9A-100%20%28%D1%8D%29%20%E2%80%94%20174%20700%20%E2%82%BD.%20https%3A%2F%2Ftermoomsk-gif.github.io%2Fogon-truba-diler%2Ftovar%2Fak-100-e.html" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="btn max" onclick="отправитьВMax(this)">💬 MAX</button>
+      <button class="btn avito" onclick="отправитьВАвито(this)">🅰 Авито</button>
     </div>
     <a class="url" href="https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html">https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html</a>
   </div>
@@ -213,6 +217,41 @@ function поделиться(кнопка){
     return;
   }
   window.prompt('Скопируйте ссылку:', адрес);
+}
+function отправитьВMax(кнопка){
+  var текст = "АК-100 (э) — 174 700 ₽. https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html";
+  var адрес = 'https://max.ru/:share?text=' + encodeURIComponent(текст);
+  var мобильный = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  if (мобильный) {                       // телефон: откроется экран «Отправить в MAX»
+    window.open(адрес, '_blank');
+    return;
+  }
+  // компьютер: ссылка :share понимает только клиент MAX, в браузере она даёт 404,
+  // поэтому копируем сообщение и открываем веб-клиент — останется вставить
+  скопировать(текст, кнопка, 'Скопировано ✓ — вставьте в чат MAX');
+  window.open('https://web.max.ru/', '_blank');
+}
+
+function отправитьВАвито(кнопка){
+  // У Авито нет ссылки-шеринга: внешний текст в чат он не принимает.
+  // Поэтому копируем текст и открываем веб-чаты Авито — вставить вручную.
+  var текст = "АК-100 (э) — 174 700 ₽. https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html";
+  скопировать(текст, кнопка, 'Скопировано ✓ — вставьте в чат Авито');
+  window.open('https://www.avito.ru/profile/messenger', '_blank');
+}
+
+function скопировать(текст, кнопка, подпись){
+  var было = кнопка ? кнопка.textContent : '';
+  function сказали(){
+    if (!кнопка) return;
+    кнопка.textContent = подпись;
+    setTimeout(function(){ кнопка.textContent = было; }, 2200);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(текст).then(сказали, function(){ window.prompt('Скопируйте текст:', текст); });
+    return;
+  }
+  window.prompt('Скопируйте текст:', текст);
 }
 </script>
 
