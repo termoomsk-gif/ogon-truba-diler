@@ -174,6 +174,7 @@ def обрезать(текст: str, длина: int = 190) -> str:
   .orderbox .ot{{font-weight:800;font-size:16.5px}}
   .orderbox .od{{color:var(--muted);font-size:14px;margin:8px 0 16px}}
   .orderbox .row{{display:flex;gap:10px;flex-wrap:wrap}}
+  .topshare{{margin:4px 0 14px}}
   .sharebox{{margin-top:26px;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:18px 20px}}
   .sharebox .st{{font-weight:800;font-size:15.5px}}
   .sharebox .sd{{color:var(--muted);font-size:13.5px;margin:6px 0 14px}}
@@ -218,6 +219,9 @@ def обрезать(текст: str, длина: int = 190) -> str:
       <h1>{title}</h1>
       <div class="mprice{класс_цены}">{цена_html}</div>
       <div>{теги}</div>
+      <div class="topshare">
+        <button class="btn ghost small" onclick="поделиться(this)">📤 Отправить ссылку</button>
+      </div>
       <div class="desc"><p>{описание}</p></div>
       <div class="orderbox">
         <div class="ot">Оформить заказ на {title}</div>
