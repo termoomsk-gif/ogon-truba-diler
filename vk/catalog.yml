@@ -1,0 +1,1522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Фид для магазина ВК «Огонь Труба | Официальный дилер» (club241341744).
+     Собран 06.12.2026 из products.json витрины: url ведёт на нашу страницу товара
+     (termoomsk-gif.github.io/ogon-truba-diler/tovar/...), в описании — мощность,
+     расход топлива, вес, габариты и дымоход; названия совпадают с живыми товарами ВК,
+     чтобы импорт обновил карточки, а не создал дубли. -->
+<yml_catalog date="2026-12-06">
+  <shop>
+    <name>Огонь Труба | Официальный дилер</name>
+    <company>Огонь Труба</company>
+    <url>https://vk.ru/ogon_truba_diler</url>
+    <currencies><currency id="RUR" rate="1"/></currencies>
+    <categories>
+      <category id="1">Воздухонагреватели</category>
+      <category id="2">Горелки</category>
+      <category id="3">Котлы</category>
+      <category id="4">Парогенераторы</category>
+    </categories>
+    <offers>
+      <offer id="1000" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50.html</url>
+        <price>149700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-50</name>
+        <description>АК-50 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5
+• Вес: 110 кг
+• Габариты (Д×Ш×В): 1300×700×600 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 3
+
+Цена: 149 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1001" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-300.html</url>
+        <price>149700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3665-3537-4631-b666-373738353336/jet200.jpeg</picture>
+        <name>Горелка Jet 300</name>
+        <description>Горелка Jet 300 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 149 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-300.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1002" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-250.html</url>
+        <price>139700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3665-3537-4631-b666-373738353336/jet200.jpeg</picture>
+        <name>Горелка Jet 250</name>
+        <description>Горелка Jet 250 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 139 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-250.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1003" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-200.html</url>
+        <price>129700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3665-3537-4631-b666-373738353336/jet200.jpeg</picture>
+        <name>Горелка Jet 200</name>
+        <description>Горелка Jet 200 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 129 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-200.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1004" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-150.html</url>
+        <price>109700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3665-3537-4631-b666-373738353336/jet200.jpeg</picture>
+        <name>Горелка Jet 150</name>
+        <description>Горелка Jet 150 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 109 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-150.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1005" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-12.html</url>
+        <price>67000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tild6664-6239-4035-b737-336433623436/__1.jpeg</picture>
+        <name>ОТВ-12</name>
+        <description>ОТВ-12 — Воздухонагреватели полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 12
+• Расход топлива, л: до 1,5
+• Вес: 60 кг
+• Габариты (Д×Ш×В): 340×550×1250 мм
+• Диаметр дымохода, мм: 110
+• Тип системы отопления: воздушный отопитель
+
+Цена: 67 000 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-12.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1006" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-2000-d.html</url>
+        <price>1959700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-2000 (Д)</name>
+        <description>АПГ-2000 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 2000
+• Расход топлива, л: до 200
+• Вес: 2500 кг
+• Производительность пара, кг/ч: 2000
+• Расход воды, л/ч: 2000
+
+Цена: 1 959 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-2000-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1007" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-2000.html</url>
+        <price>1959700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-2000</name>
+        <description>АПГ-2000 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 2000
+• Расход топлива, л: до 200
+• Вес: 2500 кг
+• Производительность пара, кг/ч: 2000
+• Расход воды, л/ч: 2000
+
+Цена: 1 959 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-2000.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1008" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1500-d.html</url>
+        <price>1559700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-1500 (Д)</name>
+        <description>АПГ-1500 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 1500
+• Расход топлива, л: до 150
+• Вес: 2000 кг
+• Производительность пара, кг/ч: 1500
+• Расход воды, л/ч: 1500
+
+Цена: 1 559 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1500-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1009" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1500.html</url>
+        <price>1559700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-1500</name>
+        <description>АПГ-1500 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 1500
+• Расход топлива, л: до 150
+• Вес: 2000 кг
+• Производительность пара, кг/ч: 1500
+• Расход воды, л/ч: 1500
+
+Цена: 1 559 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1500.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1010" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1000-d.html</url>
+        <price>1359700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-1000 (Д)</name>
+        <description>АПГ-1000 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 1000
+• Расход топлива, л: до 100
+• Вес: 1500 кг
+• Производительность пара, кг/ч: 1000
+• Расход воды, л/ч: 1000
+
+Цена: 1 359 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1000-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1011" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1000.html</url>
+        <price>1359700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-1000</name>
+        <description>АПГ-1000 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 1000
+• Расход топлива, л: до 100
+• Вес: 1500 кг
+• Производительность пара, кг/ч: 1000
+• Расход воды, л/ч: 1000
+
+Цена: 1 359 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-1000.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1012" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-700-d.html</url>
+        <price>1059700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-700 (Д)</name>
+        <description>АПГ-700 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 700
+• Расход топлива, л: до 50
+• Вес: 900 кг
+• Производительность пара, кг/ч: 700
+• Расход воды, л/ч: 500
+
+Цена: 1 059 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-700-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1013" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-700.html</url>
+        <price>1059700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-700</name>
+        <description>АПГ-700 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 700
+• Расход топлива, л: до 50
+• Вес: 900 кг
+• Производительность пара, кг/ч: 700
+• Расход воды, л/ч: 500
+
+Цена: 1 059 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-700.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1014" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-500-d.html</url>
+        <price>859700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-500 (Д)</name>
+        <description>АПГ-500 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 500
+• Расход топлива, л: до 40
+• Вес: 600 кг
+• Производительность пара, кг/ч: 500
+• Расход воды, л/ч: 400
+
+Цена: 859 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-500-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1015" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-500.html</url>
+        <price>859700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3065-4366-b962-313561356634/Frame_80_1.jpeg</picture>
+        <name>АПГ-500</name>
+        <description>АПГ-500 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 500
+• Расход топлива, л: до 40
+• Вес: 600 кг
+• Производительность пара, кг/ч: 500
+• Расход воды, л/ч: 400
+
+Цена: 859 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-500.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1016" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-300-d.html</url>
+        <price>489700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-300 (Д)</name>
+        <description>АПГ-300 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 270
+• Расход топлива, л: до 30
+• Вес: 400 кг
+• Производительность пара, кг/ч: 270
+• Расход воды, л/ч: 300
+
+Цена: 489 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-300-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1017" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-300.html</url>
+        <price>499700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-300</name>
+        <description>АПГ-300 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 270
+• Расход топлива, л: до 30
+• Вес: 400 кг
+• Производительность пара, кг/ч: 270
+• Расход воды, л/ч: 300
+
+Цена: 499 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-300.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1018" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-200-d.html</url>
+        <price>409700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-200 (Д)</name>
+        <description>АПГ-200 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 200
+• Расход топлива, л: до 20
+• Вес: 330 кг
+• Производительность пара, кг/ч: 200
+• Расход воды, л/ч: 200
+
+Цена: 409 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-200-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1019" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-200.html</url>
+        <price>429700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-200</name>
+        <description>АПГ-200 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 200
+• Расход топлива, л: до 20
+• Вес: 330 кг
+• Производительность пара, кг/ч: 200
+• Расход воды, л/ч: 200
+
+Цена: 429 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-200.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1020" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-130.html</url>
+        <price>219700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-130</name>
+        <description>ПГ-130 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 95
+• Расход топлива, л: до 10
+• Вес: 130 кг
+• Габариты (Д×Ш×В): 750×750×1500 мм
+• Производительность пара, кг/ч: 130
+• Расход воды, л/ч: 130
+
+Цена: 219 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-130.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1021" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-130-d.html</url>
+        <price>279700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-130 (Д)</name>
+        <description>АПГ-130 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Вес: 200 кг
+• Производительность пара, кг/ч: 130
+• Расход воды, л/ч: 100
+
+Цена: 279 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-130-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1022" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-130.html</url>
+        <price>299700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3965-6162-4230-b163-343262616237/Frame_79_1.jpeg</picture>
+        <name>АПГ-130</name>
+        <description>АПГ-130 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Вес: 200 кг
+• Производительность пара, кг/ч: 130
+• Расход воды, л/ч: 130
+
+Цена: 299 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-130.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1023" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-100.html</url>
+        <price>199700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-100</name>
+        <description>ПГ-100 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7,5
+• Вес: 130 кг
+• Габариты (Д×Ш×В): 650×650×1500 мм
+• Производительность пара, кг/ч: 100
+• Расход воды, л/ч: 100
+
+Цена: 199 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-100.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1024" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-70.html</url>
+        <price>179700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-70</name>
+        <description>ПГ-70 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5,5
+• Вес: 110 кг
+• Габариты (Д×Ш×В): 570×570×1500 мм
+• Производительность пара, кг/ч: 70
+• Расход воды, л/ч: 70
+
+Цена: 179 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-70.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1025" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-70-d.html</url>
+        <price>239700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3864-3933-4135-b363-653737363638/Frame_78_1.jpeg</picture>
+        <name>АПГ-70 (Д)</name>
+        <description>АПГ-70 (Д) — Парогенераторы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7
+• Вес: 150 кг
+• Производительность пара, кг/ч: 70
+• Расход воды, л/ч: 70
+
+Цена: 239 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-70-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1026" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-70.html</url>
+        <price>239700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3864-3933-4135-b363-653737363638/Frame_78_1.jpeg</picture>
+        <name>АПГ-70</name>
+        <description>АПГ-70 — Парогенераторы автоматические.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7
+• Вес: 150 кг
+• Производительность пара, кг/ч: 70
+• Расход воды, л/ч: 70
+
+Цена: 239 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/apg-70.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1027" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-50.html</url>
+        <price>139700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-50</name>
+        <description>ПГ-50 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 30
+• Расход топлива, л: до 3,5
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 500×500×1500 мм
+• Производительность пара, кг/ч: 50
+• Расход воды, л/ч: 50
+
+Цена: 139 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1028" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-25.html</url>
+        <price>104700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-25</name>
+        <description>ПГ-25 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 12
+• Расход топлива, л: до 1,5
+• Вес: 70 кг
+• Габариты (Д×Ш×В): 400×400×1400 мм
+• Производительность пара, кг/ч: 25
+• Расход воды, л/ч: 25
+
+Цена: 104 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-25.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1029" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-700-d.html</url>
+        <price>654700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-700 (Д)</name>
+        <description>АК-700 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 700
+• Расход топлива, л: до 64
+• Диаметр дымохода, мм: 400
+• Рабочее давление, кг/см2: до 3
+
+Цена: 654 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-700-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1030" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-700.html</url>
+        <price>654700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-700</name>
+        <description>АК-700 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 700
+• Расход топлива, л: до 64
+• Диаметр дымохода, мм: 400
+• Рабочее давление, кг/см2: до 3
+
+Цена: 654 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-700.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1031" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-500-d.html</url>
+        <price>539700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-500 (Д)</name>
+        <description>АК-500 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 500
+• Расход топлива, л: до 46
+• Вес: 800 кг
+• Габариты (Д×Ш×В): 2350×1400×1200 мм
+• Диаметр дымохода, мм: 400
+• Рабочее давление, кг/см2: до 3
+
+Цена: 539 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-500-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1032" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-500.html</url>
+        <price>539700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-500</name>
+        <description>АК-500 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 500
+• Расход топлива, л: до 46
+• Вес: 800 кг
+• Габариты (Д×Ш×В): 2350×1400×1200 мм
+• Диаметр дымохода, мм: 400
+• Рабочее давление, кг/см2: до 3
+
+Цена: 539 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-500.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1033" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-300-d.html</url>
+        <price>359700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-300 (Д)</name>
+        <description>АК-300 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 300
+• Расход топлива, л: до 30
+• Вес: 500 кг
+• Габариты (Д×Ш×В): 2100×900×800 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 359 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-300-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1034" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-300.html</url>
+        <price>359700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-300</name>
+        <description>АК-300 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 300
+• Расход топлива, л: до 30
+• Вес: 500 кг
+• Габариты (Д×Ш×В): 2100×900×800 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 359 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-300.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1035" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-250-d.html</url>
+        <price>320000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-250 (Д)</name>
+        <description>АК-250 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 250
+• Расход топлива, л: до 23
+• Вес: 500 кг
+• Габариты (Д×Ш×В): 2100×900×800 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 320 000 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-250-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1036" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-250.html</url>
+        <price>320000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-250</name>
+        <description>АК-250 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 300
+• Расход топлива, л: до 23
+• Вес: 500 кг
+• Габариты (Д×Ш×В): 2100×900×800 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 320 000 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-250.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1037" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-200-d.html</url>
+        <price>289700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-200 (Д)</name>
+        <description>АК-200 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 200
+• Расход топлива, л: до 20
+• Вес: 350 кг
+• Габариты (Д×Ш×В): 1900×800×700 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 289 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-200-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1038" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-200.html</url>
+        <price>289700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-200</name>
+        <description>АК-200 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 200
+• Расход топлива, л: до 20
+• Вес: 350 кг
+• Габариты (Д×Ш×В): 1900×800×700 мм
+• Диаметр дымохода, мм: 275
+• Рабочее давление, кг/см2: до 3
+
+Цена: 289 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-200.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1039" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-150-d.html</url>
+        <price>249700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-150 (Д)</name>
+        <description>АК-150 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 150
+• Расход топлива, л: до 15
+• Вес: 220 кг
+• Габариты (Д×Ш×В): 1800×800×700 мм
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 249 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-150-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1040" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-150.html</url>
+        <price>249700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-150</name>
+        <description>АК-150 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 150
+• Расход топлива, л: до 15
+• Вес: 220 кг
+• Габариты (Д×Ш×В): 1800×800×700 мм
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 249 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-150.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1041" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html</url>
+        <price>174700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-100 (э)</name>
+        <description>АК-100 (э) — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 174 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-e.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1042" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-d-ekonom.html</url>
+        <price>174700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-100 (Д) эконом</name>
+        <description>АК-100 (Д) эконом — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 174 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-d-ekonom.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1043" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-d.html</url>
+        <price>184700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-100 (Д)</name>
+        <description>АК-100 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Вес: 130 кг
+• Габариты (Д×Ш×В): 1500×700×600 мм
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 184 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1044" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100.html</url>
+        <price>184700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-100</name>
+        <description>АК-100 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 100
+• Расход топлива, л: до 10
+• Вес: 130 кг
+• Габариты (Д×Ш×В): 1450×700×600 мм
+• Диаметр дымохода, мм: 220
+• Рабочее давление, кг/см2: до 3
+
+Цена: 184 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-100.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1045" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-95.html</url>
+        <price>101700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-6237-4339-a536-336335623363/__1.jpeg</picture>
+        <name>Огонь Труба 95</name>
+        <description>Огонь Труба 95 — Котлы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 95
+• Расход топлива, л: до 10
+• Вес: 170 кг
+• Габариты (Д×Ш×В): 660×660×1400 мм
+• Диаметр дымохода, мм: 225
+• Способ розжига: ручной
+
+Цена: 101 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-95.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1046" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-70.html</url>
+        <price>91700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-6237-4339-a536-336335623363/__1.jpeg</picture>
+        <name>Огонь Труба 70</name>
+        <description>Огонь Труба 70 — Котлы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7,5
+• Вес: 150 кг
+• Габариты (Д×Ш×В): 610×610×1400 мм
+• Диаметр дымохода, мм: 165
+• Способ розжига: ручной
+
+Цена: 91 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-70.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1047" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-50.html</url>
+        <price>79700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-6237-4339-a536-336335623363/__1.jpeg</picture>
+        <name>Огонь Труба 50</name>
+        <description>Огонь Труба 50 — Котлы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5,5
+• Вес: 110 кг
+• Габариты (Д×Ш×В): 470×470×1400 мм
+• Диаметр дымохода, мм: 165
+• Способ розжига: ручной
+
+Цена: 79 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1048" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-e.html</url>
+        <price>139700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-50 (э)</name>
+        <description>АК-50 (э) — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 1200×650×550 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 3
+
+Цена: 139 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-e.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1049" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-d-ekonom.html</url>
+        <price>139700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-50 (Д) эконом</name>
+        <description>АК-50 (Д) эконом — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 1200×650×550 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 3
+
+Цена: 139 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-d-ekonom.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1050" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-d.html</url>
+        <price>149700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3735-3936-4839-b364-346638386561/50_1.jpeg</picture>
+        <name>АК-50 (Д)</name>
+        <description>АК-50 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5
+• Вес: 110 кг
+• Габариты (Д×Ш×В): 1300×700×600 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 3
+
+Цена: 149 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-50-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1051" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-40-d.html</url>
+        <price>129700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-40 (Д)</name>
+        <description>АК-40 (Д) — Котлы автоматические дизельные.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 3
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 1200×650×550 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 1
+
+Цена: 129 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-40-d.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1052" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-40.html</url>
+        <price>129700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-3662-4136-b235-303535633535/40_1.jpeg</picture>
+        <name>АК-40</name>
+        <description>АК-40 — Котлы автоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 3
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 1200×650×550 мм
+• Диаметр дымохода, мм: 160
+• Рабочее давление, кг/см2: до 1
+
+Цена: 129 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ak-40.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1053" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-30.html</url>
+        <price>69700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-6237-4339-a536-336335623363/__1.jpeg</picture>
+        <name>Огонь Труба 30</name>
+        <description>Огонь Труба 30 — Котлы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 30
+• Расход топлива, л: до 3.5
+• Вес: 90 кг
+• Габариты (Д×Ш×В): 400×400×1400 мм
+• Диаметр дымохода, мм: 135
+• Способ розжига: ручной
+
+Цена: 69 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-30.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1054" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-12.html</url>
+        <price>54700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://static.tildacdn.com/tild3630-6237-4339-a536-336335623363/__1.jpeg</picture>
+        <name>Огонь Труба 12</name>
+        <description>Огонь Труба 12 — Котлы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 12
+• Расход топлива, л: до 1,5
+• Вес: 60 кг
+• Габариты (Д×Ш×В): 300×300×1400 мм
+• Диаметр дымохода, мм: 110
+• Способ розжига: ручной
+
+Цена: 54 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/ogon-truba-12.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1055" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-2000.html</url>
+        <price>309700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor3337-3333-4435-b638-633531363065/84203709.jpg</picture>
+        <name>Горелка Super Jet 2000</name>
+        <description>Горелка Super Jet 2000 — Многотопливные горелки.
+
+Характеристики:
+• Мощность, кВт: 500-2000
+• Расход топлива, л: 50-200
+• Диаметр дула, мм: 160
+• Кол-во форсунок: 6
+• Давление воздуха, кг/см2: до 6
+• Кол-во ступеней: 3
+
+Цена: 309 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-2000.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1056" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1500.html</url>
+        <price>259700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor3337-3333-4435-b638-633531363065/84203709.jpg</picture>
+        <name>Горелка Super Jet 1500</name>
+        <description>Горелка Super Jet 1500 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 259 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1500.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1057" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1000-dizel.html</url>
+        <price>242000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor3337-3333-4435-b638-633531363065/84203709.jpg</picture>
+        <name>Горелка Super Jet 1000 Дизель</name>
+        <description>Горелка Super Jet 1000 Дизель — Дизельные горелки.
+
+Характеристики:
+
+Цена: 242 000 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1000-dizel.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1058" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1000.html</url>
+        <price>229700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor3337-3333-4435-b638-633531363065/84203709.jpg</picture>
+        <name>Горелка Super Jet 1000</name>
+        <description>Горелка Super Jet 1000 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 229 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-super-jet-1000.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1059" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-500.html</url>
+        <price>179700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor6438-6131-4565-b963-643232336164/19600720.jpg</picture>
+        <name>Горелка Jet 500</name>
+        <description>Горелка Jet 500 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 179 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-500.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1060" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-100.html</url>
+        <price>84700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3435-4734-b862-646433396231/eco_jet_1.jpeg</picture>
+        <name>Горелка Jet 100</name>
+        <description>Горелка Jet 100 — Многотопливные горелки.
+
+Характеристики:
+
+Цена: 84 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-jet-100.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1061" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-diezel-100.html</url>
+        <price>84700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3033-3130-4932-a433-313132353632/__1.jpeg</picture>
+        <name>Горелка Diezel 100</name>
+        <description>Горелка Diezel 100 — Дизельные горелки.
+
+Характеристики:
+
+Цена: 84 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-diezel-100.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1062" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-eco-jet-50.html</url>
+        <price>74700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3435-4734-b862-646433396231/eco_jet_1.jpeg</picture>
+        <name>Горелка Eco Jet+ 50</name>
+        <description>Горелка Eco Jet+ 50 — Многотопливные горелки.
+
+Характеристики:
+• Мощность, кВт: до 50
+• Расход топлива, л: 1-5
+• Диаметр дула, мм: 90
+• Кол-во форсунок: 1
+• Давление воздуха, кг/см2: до 2
+• Кол-во ступеней: 2
+
+Цена: 74 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-eco-jet-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1063" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-diezel-50.html</url>
+        <price>74700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3033-3130-4932-a433-313132353632/__1.jpeg</picture>
+        <name>Горелка Diezel 50</name>
+        <description>Горелка Diezel 50 — Дизельные горелки.
+
+Характеристики:
+
+Цена: 74 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-diezel-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Дизель</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1064" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-eco-jet-40.html</url>
+        <price>64700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/tild3937-3435-4734-b862-646433396231/eco_jet_1.jpeg</picture>
+        <name>Горелка Eco Jet 40</name>
+        <description>Горелка Eco Jet 40 — Многотопливные горелки.
+
+Характеристики:
+• Мощность, кВт: до 40
+• Расход топлива, л: 4
+• Вес: 8 кг
+• Габариты (Д×Ш×В): 40×48×32 мм
+• Диаметр дула, мм: 85
+• Кол-во форсунок: 1
+• Давление воздуха, кг/см2: до 1
+• Топливо: Отработанное масло
+• Автоматика: Есть
+• Подогрев топлива: Есть
+• Питание: 220
+
+Цена: 64 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/gorelka-eco-jet-40.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1065" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-95.html</url>
+        <price>144700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tild6664-6239-4035-b737-336433623436/__1.jpeg</picture>
+        <name>ОТВ-95</name>
+        <description>ОТВ-95 — Воздухонагреватели полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 90
+• Расход топлива, л: до 10
+• Вес: 140 кг
+• Габариты (Д×Ш×В): 690×850×1350 мм
+• Диаметр дымохода, мм: 220
+• Тип системы отопления: воздушный отопитель
+
+Цена: 144 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-95.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1066" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-70.html</url>
+        <price>112700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tild6664-6239-4035-b737-336433623436/__1.jpeg</picture>
+        <name>ОТВ-70</name>
+        <description>ОТВ-70 — Воздухонагреватели полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7,5
+• Вес: 120 кг
+• Габариты (Д×Ш×В): 590×750×1350 мм
+• Диаметр дымохода, мм: 160
+• Тип системы отопления: воздушный отопитель
+
+Цена: 112 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-70.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1067" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-50.html</url>
+        <price>89700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tild6664-6239-4035-b737-336433623436/__1.jpeg</picture>
+        <name>ОТВ-50</name>
+        <description>ОТВ-50 — Воздухонагреватели полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 50
+• Расход топлива, л: до 5,5
+• Вес: 100 кг
+• Габариты (Д×Ш×В): 510×670×1350 мм
+• Диаметр дымохода, мм: 160
+• Тип системы отопления: воздушный отопитель
+
+Цена: 89 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-50.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+      <offer id="1068" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-30.html</url>
+        <price>79700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/tild6664-6239-4035-b737-336433623436/__1.jpeg</picture>
+        <name>ОТВ-30</name>
+        <description>ОТВ-30 — Воздухонагреватели полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 30
+• Расход топлива, л: до 3,5
+• Вес: 80 кг
+• Габариты (Д×Ш×В): 440×600×1350 мм
+• Диаметр дымохода, мм: 135
+• Тип системы отопления: воздушный отопитель
+
+Цена: 79 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/otv-30.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
