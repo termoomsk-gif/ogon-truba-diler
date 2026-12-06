@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Фид магазина ВК «Огонь Труба | Официальный дилер» (club241341744), собран 06.12.2026.
+     url ведёт на нашу страницу товара termoomsk-gif.github.io/ogon-truba-diler/tovar/...;
+     в описании мощность, расход, вес, габариты, дымоход, цена и телефон.
+     Названия совпадают с живыми товарами ВК — импорт должен обновить карточки без дублей. -->
+<yml_catalog date="2026-12-06">
+  <shop>
+    <name>Огонь Труба | Официальный дилер</name>
+    <company>Огонь Труба</company>
+    <url>https://vk.ru/ogon_truba_diler</url>
+    <currencies><currency id="RUR" rate="1"/></currencies>
+    <categories>
+      <category id="1">Воздухонагреватели</category>
+      <category id="2">Горелки</category>
+      <category id="3">Котлы</category>
+      <category id="4">Парогенераторы</category>
+    </categories>
+    <offers>
+      <offer id="1023" available="true">
+        <url>https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-100.html</url>
+        <price>199700</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://static.tildacdn.com/tild3538-3165-4565-b631-653130343335/__1.jpeg</picture>
+        <name>ПГ-100</name>
+        <description>ПГ-100 — Парогенераторы полуавтоматические.
+
+Характеристики:
+• Мощность, кВт: 70
+• Расход топлива, л: до 7,5
+• Вес: 130 кг
+• Габариты (Д×Ш×В): 650×650×1500 мм
+• Производительность пара, кг/ч: 100
+• Расход воды, л/ч: 100
+
+Цена: 199 700 ₽. Отгружаем со склада завода в Омске, доставка по России любой ТК, документы и гарантия производителя.
+Подробнее о модели: https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-100.html
+Официальный дилер завода «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru</description>
+        <param name="Топливо">Отработанное масло</param>
+        <param name="Автоматика">Автоматический</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
