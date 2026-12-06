@@ -410,9 +410,13 @@
 
 <script src="js/products-data.js"></script>
 <script src="js/products-img.js"></script>
+<script src="js/product-pages.js"></script>
 <script>
 /* ---- helpers ---- */
 const P = window.PRODUCTS;
+/* карта «название товара → постоянная страница tovar/<slug>.html» (собирается
+   скриптом _tools/собрать_страницы_товаров.py вместе со страницами) */
+const PAGES = window.PRODUCT_PAGES || {};
 const imgByGroup = {
   'Котлы':'img/cat/kotli.jpg',
   'Парогенераторы':'img/cat/parogener.jpg',
@@ -445,6 +449,59 @@ function powerLine(p){
   if(s) out.push('⚡ '+s+' кВт');
   if(r) out.push('🛢 '+r+' л');
   return out.join(' · ');
+}
+
+/* ---- вес и габариты ----
+   В данных вес лежит под тремя разными ключами («Вес», «Вес, кг», «Масса, кг»),
+   поэтому подписи сводим к одному виду и дописываем единицы измерения. */
+const SPEC_ALIAS = {
+  'Вес':'Вес', 'Вес, кг':'Вес', 'Масса, кг':'Вес',
+  'ДxШxВ':'Габариты (Д×Ш×В)', 'Д×Ш×В':'Габариты (Д×Ш×В)'
+};
+const SPEC_MAIN = {'Вес':1, 'Габариты (Д×Ш×В)':1};
+function specLabel(k){ return SPEC_ALIAS[k] || k; }
+function specValue(label, v){
+  let t = Array.isArray(v) ? v.join(', ') : String(v==null?'':v);
+  t = t.replace(/\u00a0/g,' ').trim();
+  if(label==='Вес'){ return t.replace(/\s*кг\.?$/,'') + ' кг'; }
+  if(label.indexOf('Габариты')===0){ return t.replace(/\s*мм\.?$/,'').replace(/[xX*]/g,'×') + ' мм'; }
+  return t;
+}
+/* [{label, value, main}] — только заполненные характеристики */
+function specRows(p){
+  const out=[];
+  for(const [k,v] of Object.entries(p.specs||{})){
+    if(k==='Доп.' || v==null || v==='') continue;
+    const label = specLabel(k);
+    out.push({label, value: specValue(label, v), main: !!SPEC_MAIN[label]});
+  }
+  // вес и габариты оставляем строками в конце таблицы (они подсвечены),
+  // чтобы первой шла мощность — так же, как на постоянной странице товара
+  out.sort((a,b)=> (a.main?1:0)-(b.main?1:0));
+  return out;
+}
+/* строка под мощностью в компактной карточке: «⚖ 130 кг · 📦 1450×700×600 мм» */
+function massLine(p){
+  const rows = specRows(p).filter(r=>r.main);
+  if(!rows.length) return '';
+  return rows.map(r=> (r.label==='Вес'?'⚖ ':'📦 ') + r.value).join(' · ');
+}
+function pageHref(p){ return PAGES[p.title] || ''; }
+function openProdBySlug(slug){
+  const title = Object.keys(PAGES).find(t=> PAGES[t].split('/').pop()===slug+'.html');
+  if(title) openProd(title);
+}
+function copyProdLink(title, btn){
+  const href = PAGES[title];
+  if(!href) return;
+  const full = location.origin + location.pathname.replace(/index\.html$/,'') + href;
+  const done = ()=>{ if(!btn) return; const было=btn.textContent;
+    btn.textContent='Скопировано ✓'; setTimeout(()=>btn.textContent=было, 1600); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(full).then(done, ()=>prompt('Ссылка на товар:', full));
+  } else {
+    prompt('Ссылка на товар:', full);
+  }
 }
 
 /* ---- render category cards (top) ---- */
@@ -516,12 +573,14 @@ function renderGrid(list,g){
   $('#empty').style.display='none';
   list.forEach(p=>{
     const pr=fmtPrice(p.price); const tg=tagText(p);
+    const ml=massLine(p);
     h+=`<div class="pcard">
       <div class="ph"><img src="${prodImg(p)}" alt="${esc(p.title)}" loading="lazy">
         <span class="tag">${esc(tg.t)}</span></div>
       <div class="bd">
         <h3>${esc(p.title)}</h3>
         <div class="power">${powerLine(p)}</div>
+        ${ml?`<div class="power dims">${esc(ml)}</div>`:''}
         <div class="price">${pr.html}${p.old?`<span class="old">${String(p.old).replace(/\B(?=(\d{3})+(?!\d))/g,' ')} ₽</span>`:''}</div>
         <div class="acts">
           <button class="btn small primary" onclick="openProd('${p.title.replace(/'/g,"\\'")}')">Заказать</button>
@@ -537,13 +596,19 @@ function openProd(title){
   const p=P.find(x=>x.title===title); if(!p) return;
   const pr=fmtPrice(p.price);
   let specsRows='';
-  if(p.specs) for(const[k,v]of Object.entries(p.specs)){
-    if(k==='Доп.') continue;
-    const val=Array.isArray(v)?v.join(', '):v;
-    specsRows+=`<tr><td>${esc(k)}</td><td>${esc(String(val).replace(/\u00a0/g,' '))}</td></tr>`;
+  for(const r of specRows(p)){
+    specsRows+=`<tr${r.main?' class="hi"':''}><td>${esc(r.label)}</td><td>${esc(r.value)}</td></tr>`;
   }
   const fuelTag=p.fuel==='—'?'':`<span class="ftag">Топливо: ${esc(p.fuel)}</span>`;
   const autoTag=p.autotype?`<span class="ftag">${esc(p.autotype)}</span>`:'';
+  const href=pageHref(p);
+  const permalink = href ? `<div class="permlink">
+      <div class="pl-txt">Постоянная ссылка на этот товар — можно отправить клиенту в чат:</div>
+      <div class="pl-row">
+        <a class="pl-url" href="${href}" target="_blank" rel="noopener">${location.host}/${href}</a>
+        <button class="btn small ghost" onclick="copyProdLink('${p.title.replace(/'/g,"\\'")}', this)">Копировать</button>
+      </div>
+    </div>` : '';
   $('#modal').innerHTML=`
     <button class="x" onclick="closeModal()">✕</button>
     <div class="mtop">
@@ -558,6 +623,7 @@ function openProd(title){
     </div>
     <div class="mbody">
       ${specsRows?`<h4>Характеристики</h4><table class="specs">${specsRows}</table>`:''}
+      ${permalink}
       <div class="orderbox">
         <div class="ot">Оформить заказ на ${esc(p.title)}</div>
         <div class="od">Позвоните или напишите — подберём комплектацию, рассчитаем доставку до вашего объекта. Заказ оформляется от имени производителя «Огонь Труба».</div>
@@ -587,6 +653,14 @@ document.addEventListener('DOMContentLoaded',()=>{
     a.addEventListener('click',e=>{setGroup(a.dataset.group);});
   });
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+  // короткая ссылка на товар: index.html#p=ak-100 открывает его карточку
+  const mHash=/^#p=([\w-]+)$/.exec(location.hash||'');
+  if(mHash){ openProdBySlug(mHash[1]); }
+  // переход по истории браузера (назад/вперёд) тоже раскрывает карточку
+  window.addEventListener('hashchange',()=>{
+    const m=/^#p=([\w-]+)$/.exec(location.hash||'');
+    if(m){ openProdBySlug(m[1]); } else if($('#mask').classList.contains('open')){ closeModal(); }
+  });
 });
 </script>
 

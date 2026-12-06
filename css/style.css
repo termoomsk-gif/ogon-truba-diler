@@ -225,3 +225,15 @@ html{scroll-padding-top:70px}
   .pcard .ph{height:150px}
 }
 @media(max-width:720px){.mtop{grid-template-columns:1fr}.mtop .img{height:200px}}
+
+/* ── вес и габариты в карточке товара + постоянная ссылка на товар ──────────
+   Появились 06.12.2026: в данных вес лежал под тремя ключами, подписи сводим
+   к «Вес» и «Габариты (Д×Ш×В)»; ссылка ведёт на страницу tovar/<slug>.html */
+.pcard .power.dims{color:#8ea3bb;font-size:12.5px;margin-top:2px}
+table.specs tr.hi td{background:rgba(255,107,43,.10);font-weight:700}
+table.specs tr.hi td:first-child{color:var(--accent2)}
+.permlink{margin-top:16px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+.permlink .pl-txt{color:var(--muted);font-size:12.5px;margin-bottom:8px}
+.permlink .pl-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.permlink .pl-url{font-size:13px;color:var(--accent2);word-break:break-all}
+.permlink .pl-url:hover{text-decoration:underline}

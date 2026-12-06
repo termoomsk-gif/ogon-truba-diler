@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://termoomsk-gif.github.io/ogon-truba-diler/sitemap.xml
