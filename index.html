@@ -651,6 +651,21 @@ function openProd(title){
   const absUrl=href?prodUrl(p.title):'';
   const shareText=encodeURIComponent(p.title+(p.price!=='по запросу'?' — '+fmtPrice(p.price).html.replace(/<[^>]+>/g,''):''));
   const shareUrl=encodeURIComponent(absUrl);
+  const vkImage=encodeURIComponent(location.origin + location.pathname.replace(/index\.html$/,'') + prodImg(p).replace(/^\.?\//,''));
+  const vkTitle=encodeURIComponent(p.title);
+  const vkFacts = specRows(p).map(r=>{
+    if(r.label==='Мощность, кВт') return 'мощность '+r.value+' кВт';
+    if(r.label==='Расход топлива, л') return 'расход '+r.value+' л/ч';
+    if(r.label==='Вес') return 'вес '+r.value;
+    if(r.label.indexOf('Габариты')===0) return 'габариты '+r.value;
+    return null;
+  }).filter(Boolean);
+  const vkDesc=encodeURIComponent(
+    p.title + ' — ' + (p.price!=='по запросу' ? fmtPrice(p.price).html.replace(/<[^>]+>/g,'') : 'цена по запросу')
+    + (vkFacts.length ? ': '+vkFacts.join(', ') : '')
+    + '. Официальный дилер завода «Огонь Труба», доставка по России.'
+  );
+  const vkLink=`https://vk.com/share.php?url=${shareUrl}&title=${vkTitle}&image=${vkImage}&description=${vkDesc}&noparse=true`;
   const permalink = href ? `<div class="permlink">
       <div class="pl-txt">Ссылка на этот товар — можно отправить клиенту в чат:</div>
       <div class="pl-row">
@@ -661,6 +676,7 @@ function openProd(title){
         <button class="btn small ghost" onclick="copyProdLink('${p.title.replace(/'/g,"\\'")}', this)">Копировать</button>
         <a class="btn small ghost" href="https://t.me/share/url?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener">✈️ Telegram</a>
         <a class="btn small ghost" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn small ghost" href="${vkLink}" target="_blank" rel="noopener">ВКонтакте</a>
         <button class="btn small ghost" onclick="shareProdToMessenger('${p.title.replace(/'/g,"\\'")}', 'max', this)">💬 MAX</button>
         <button class="btn small ghost" onclick="shareProdToMessenger('${p.title.replace(/'/g,"\\'")}', 'avito', this)">🅰 Авито</button>
       </div>

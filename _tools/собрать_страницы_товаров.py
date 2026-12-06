@@ -182,6 +182,7 @@ def обрезать(текст: str, длина: int = 190) -> str:
   .sharebox .url{{display:block;margin-top:12px;font-size:13px;color:var(--accent2);word-break:break-all}}
   .btn.tg{{background:#2aabee;color:#fff}}
   .btn.wa{{background:#25d366;color:#fff}}
+  .btn.vk{{background:#0077ff;color:#fff}}
   .btn.max{{background:#5b6cff;color:#fff}}
   .btn.avito{{background:#ff6163;color:#fff}}
   .note{{color:var(--muted);font-size:13px;margin-top:16px}}
@@ -249,6 +250,7 @@ def обрезать(текст: str, длина: int = 190) -> str:
       <button class="btn primary" onclick="поделиться(this)">📤 Поделиться ссылкой</button>
       <a class="btn tg" href="https://t.me/share/url?url={url_код}&text={текст_код}" target="_blank" rel="noopener">✈️ Telegram</a>
       <a class="btn wa" href="https://wa.me/?text={текст_wa_код}" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn vk" href="{вк_ссылка}" target="_blank" rel="noopener">ВКонтакте</a>
       <button class="btn max" onclick="отправитьВMax(this)">💬 MAX</button>
       <button class="btn avito" onclick="отправитьВАвито(this)">🅰 Авито</button>
     </div>
@@ -402,6 +404,22 @@ def собрать_страницу(товар, slug, карта_картино�
         сводка = ", ".join(f"{п.lower()} {з}" for п, з in строки[:4])
         описание = f"{название} — {сводка}. Официальный дилер завода «Огонь Труба», доставка по России."
 
+    # короткое описание для шеринга: цена + ключевые цифры, а не общий абзац завода
+    факты = []
+    for подпись, значение in строки:
+        if подпись == "Мощность, кВт":
+            факты.append(f"мощность {значение} кВт")
+        elif подпись == "Расход топлива, л":
+            факты.append(f"расход {значение} л/ч")
+        elif подпись == "Вес":
+            факты.append(f"вес {значение}")
+        elif подпись.startswith("Габариты"):
+            факты.append(f"габариты {значение}")
+    описание_шеринга = f"{название} — {цена_короткая}"
+    if факты:
+        описание_шеринга += ": " + ", ".join(факты)
+    описание_шеринга += ". Официальный дилер завода «Огонь Труба», доставка по России."
+
     теги = []
     if товар.get("autotype"):
         теги.append(f'<span class="ftag">{esc(товар["autotype"])}</span>')
@@ -493,6 +511,12 @@ def собрать_страницу(товар, slug, карта_картино�
         почта=ПОЧТА,
         тема_письма=esc(f"Заказ: {название}"),
         url_код=quote(url, safe=""),
+        вк_ссылка="https://vk.com/share.php?url={}&title={}&image={}&description={}&noparse=true".format(
+            quote(url, safe=""),
+            quote(название, safe=""),
+            quote(картинка_абс, safe=""),
+            quote(описание_шеринга, safe=""),
+        ),
         текст_js=json.dumps(f"{название} — {цена_короткая}. {url}", ensure_ascii=False),
         текст_код=quote(f"{название} — {цена_короткая}", safe=""),
         текст_wa_код=quote(f"{название} — {цена_короткая}. {url}", safe=""),
