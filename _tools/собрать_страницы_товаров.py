@@ -19,6 +19,7 @@ import datetime
 import json
 import re
 import sys
+from urllib.parse import quote
 from pathlib import Path
 
 КОРЕНЬ = Path(__file__).resolve().parent.parent
@@ -173,6 +174,13 @@ def обрезать(текст: str, длина: int = 190) -> str:
   .orderbox .ot{{font-weight:800;font-size:16.5px}}
   .orderbox .od{{color:var(--muted);font-size:14px;margin:8px 0 16px}}
   .orderbox .row{{display:flex;gap:10px;flex-wrap:wrap}}
+  .sharebox{{margin-top:26px;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:18px 20px}}
+  .sharebox .st{{font-weight:800;font-size:15.5px}}
+  .sharebox .sd{{color:var(--muted);font-size:13.5px;margin:6px 0 14px}}
+  .sharebox .row{{display:flex;gap:10px;flex-wrap:wrap}}
+  .sharebox .url{{display:block;margin-top:12px;font-size:13px;color:var(--accent2);word-break:break-all}}
+  .btn.tg{{background:#2aabee;color:#fff}}
+  .btn.wa{{background:#25d366;color:#fff}}
   .note{{color:var(--muted);font-size:13px;margin-top:16px}}
   .siblings{{margin-top:28px}}
   .siblings a{{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:10px;
@@ -226,6 +234,19 @@ def обрезать(текст: str, длина: int = 190) -> str:
 
   {блок_характеристик}
 
+  <div class="sharebox">
+    <div class="st">📤 Отправить эту карточку клиенту или коллеге</div>
+    <div class="sd">Ссылка ведёт прямо на этот товар — с фото, ценой, весом и габаритами.
+      На телефоне кнопка откроет меню «Отправить» (WhatsApp, Telegram, почта — что установлено),
+      на компьютере ссылка скопируется в буфер обмена.</div>
+    <div class="row">
+      <button class="btn primary" onclick="поделиться(this)">📤 Поделиться ссылкой</button>
+      <a class="btn tg" href="https://t.me/share/url?url={url_код}&text={текст_код}" target="_blank" rel="noopener">✈️ Telegram</a>
+      <a class="btn wa" href="https://wa.me/?text={текст_wa_код}" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <a class="url" href="{url}">{url}</a>
+  </div>
+
   <div class="note">Цены ориентировочные, актуальные уточняйте у менеджера. Заказы и оплата оформляются
     от имени производителя ООО «Огонь Труба». Вес и габариты — по паспорту изделия; если параметр не указан,
     его уточняем у завода.</div>
@@ -237,6 +258,32 @@ def обрезать(текст: str, длина: int = 190) -> str:
   Огонь Труба · официальный дилер завода · {телефон} · {почта} · доставка по России ·
   <a href="../index.html#catalog">каталог</a> · <a href="../documents.html">документы и сертификаты</a>
 </div>
+
+<script>
+/* «Поделиться»: на телефоне — системное меню (navigator.share), на компьютере — копирование.
+   Порядок важен: navigator.share есть только в https и только в мобильных браузерах,
+   поэтому сначала пробуем его, потом буфер обмена, потом prompt как последний вариант. */
+function поделиться(кнопка){{
+  var адрес = '{url}';
+  var заголовок = document.title;
+  var было = кнопка.textContent;
+  function сказали(текст){{
+    кнопка.textContent = текст;
+    setTimeout(function(){{ кнопка.textContent = было; }}, 1800);
+  }}
+  if (navigator.share) {{
+    navigator.share({{ title: заголовок, text: заголовок, url: адрес }})
+      .catch(function(){{}});            // пользователь закрыл меню — это нормально, не ругаемся
+    return;
+  }}
+  if (navigator.clipboard && navigator.clipboard.writeText) {{
+    navigator.clipboard.writeText(адрес).then(function(){{ сказали('Ссылка скопирована ✓'); }},
+      function(){{ window.prompt('Скопируйте ссылку:', адрес); }});
+    return;
+  }}
+  window.prompt('Скопируйте ссылку:', адрес);
+}}
+</script>
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -402,6 +449,9 @@ def собрать_страницу(товар, slug, карта_картино�
         телефон_чистый=ТЕЛЕФОН.replace(" ", ""),
         почта=ПОЧТА,
         тема_письма=esc(f"Заказ: {название}"),
+        url_код=quote(url, safe=""),
+        текст_код=quote(f"{название} — {цена_короткая}", safe=""),
+        текст_wa_код=quote(f"{название} — {цена_короткая}. {url}", safe=""),
         блок_характеристик=блок,
         соседи=блок_соседей,
     )

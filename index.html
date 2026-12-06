@@ -494,7 +494,7 @@ function openProdBySlug(slug){
 function copyProdLink(title, btn){
   const href = PAGES[title];
   if(!href) return;
-  const full = location.origin + location.pathname.replace(/index\.html$/,'') + href;
+  const full = prodUrl(title);
   const done = ()=>{ if(!btn) return; const было=btn.textContent;
     btn.textContent='Скопировано ✓'; setTimeout(()=>btn.textContent=было, 1600); };
   if(navigator.clipboard && navigator.clipboard.writeText){
@@ -502,6 +502,28 @@ function copyProdLink(title, btn){
   } else {
     prompt('Ссылка на товар:', full);
   }
+}
+function prodUrl(title){
+  const href = PAGES[title] || '';
+  return location.origin + location.pathname.replace(/index\.html$/,'') + href;
+}
+/* «Поделиться»: на телефоне открывает меню «Отправить», на компьютере копирует ссылку */
+function shareProdLink(title, btn){
+  const href = PAGES[title];
+  if(!href) return;
+  const full = prodUrl(title);
+  const было = btn.textContent;
+  const сказали = (т)=>{ btn.textContent = т; setTimeout(()=>btn.textContent=было, 1600); };
+  if(navigator.share){
+    navigator.share({title: title + ' — Огонь Труба', text: title, url: full}).catch(()=>{});
+    return;
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(full).then(()=>сказали('Ссылка скопирована ✓'),
+      ()=>prompt('Ссылка на товар:', full));
+    return;
+  }
+  prompt('Ссылка на товар:', full);
 }
 
 /* ---- render category cards (top) ---- */
@@ -602,11 +624,19 @@ function openProd(title){
   const fuelTag=p.fuel==='—'?'':`<span class="ftag">Топливо: ${esc(p.fuel)}</span>`;
   const autoTag=p.autotype?`<span class="ftag">${esc(p.autotype)}</span>`:'';
   const href=pageHref(p);
+  const absUrl=href?prodUrl(p.title):'';
+  const shareText=encodeURIComponent(p.title+(p.price!=='по запросу'?' — '+fmtPrice(p.price).html.replace(/<[^>]+>/g,''):''));
+  const shareUrl=encodeURIComponent(absUrl);
   const permalink = href ? `<div class="permlink">
-      <div class="pl-txt">Постоянная ссылка на этот товар — можно отправить клиенту в чат:</div>
+      <div class="pl-txt">Ссылка на этот товар — можно отправить клиенту в чат:</div>
       <div class="pl-row">
         <a class="pl-url" href="${href}" target="_blank" rel="noopener">${location.host}/${href}</a>
+      </div>
+      <div class="pl-row" style="margin-top:10px">
+        <button class="btn small primary" onclick="shareProdLink('${p.title.replace(/'/g,"\\'")}', this)">📤 Поделиться</button>
         <button class="btn small ghost" onclick="copyProdLink('${p.title.replace(/'/g,"\\'")}', this)">Копировать</button>
+        <a class="btn small ghost" href="https://t.me/share/url?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener">✈️ Telegram</a>
+        <a class="btn small ghost" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>` : '';
   $('#modal').innerHTML=`

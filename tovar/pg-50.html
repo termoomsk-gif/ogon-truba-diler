@@ -111,6 +111,13 @@
   .orderbox .ot{font-weight:800;font-size:16.5px}
   .orderbox .od{color:var(--muted);font-size:14px;margin:8px 0 16px}
   .orderbox .row{display:flex;gap:10px;flex-wrap:wrap}
+  .sharebox{margin-top:26px;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:18px 20px}
+  .sharebox .st{font-weight:800;font-size:15.5px}
+  .sharebox .sd{color:var(--muted);font-size:13.5px;margin:6px 0 14px}
+  .sharebox .row{display:flex;gap:10px;flex-wrap:wrap}
+  .sharebox .url{display:block;margin-top:12px;font-size:13px;color:var(--accent2);word-break:break-all}
+  .btn.tg{background:#2aabee;color:#fff}
+  .btn.wa{background:#25d366;color:#fff}
   .note{color:var(--muted);font-size:13px;margin-top:16px}
   .siblings{margin-top:28px}
   .siblings a{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:10px;
@@ -164,6 +171,19 @@
 
   <h2 class="sect">Характеристики</h2><table class="prodspecs"><tr><td>Мощность, кВт</td><td>30</td></tr><tr><td>Расход топлива, л</td><td>до 3,5</td></tr><tr><td>Производительность пара, кг/ч</td><td>50</td></tr><tr><td>Расход воды, л/ч</td><td>50</td></tr><tr class="hi"><td>Вес</td><td>90 кг</td></tr><tr class="hi"><td>Габариты (Д×Ш×В)</td><td>500×500×1500 мм</td></tr></table>
 
+  <div class="sharebox">
+    <div class="st">📤 Отправить эту карточку клиенту или коллеге</div>
+    <div class="sd">Ссылка ведёт прямо на этот товар — с фото, ценой, весом и габаритами.
+      На телефоне кнопка откроет меню «Отправить» (WhatsApp, Telegram, почта — что установлено),
+      на компьютере ссылка скопируется в буфер обмена.</div>
+    <div class="row">
+      <button class="btn primary" onclick="поделиться(this)">📤 Поделиться ссылкой</button>
+      <a class="btn tg" href="https://t.me/share/url?url=https%3A%2F%2Ftermoomsk-gif.github.io%2Fogon-truba-diler%2Ftovar%2Fpg-50.html&text=%D0%9F%D0%93-50%20%E2%80%94%20139%20700%20%E2%82%BD" target="_blank" rel="noopener">✈️ Telegram</a>
+      <a class="btn wa" href="https://wa.me/?text=%D0%9F%D0%93-50%20%E2%80%94%20139%20700%20%E2%82%BD.%20https%3A%2F%2Ftermoomsk-gif.github.io%2Fogon-truba-diler%2Ftovar%2Fpg-50.html" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <a class="url" href="https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-50.html">https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-50.html</a>
+  </div>
+
   <div class="note">Цены ориентировочные, актуальные уточняйте у менеджера. Заказы и оплата оформляются
     от имени производителя ООО «Огонь Труба». Вес и габариты — по паспорту изделия; если параметр не указан,
     его уточняем у завода.</div>
@@ -175,6 +195,32 @@
   Огонь Труба · официальный дилер завода · +7 928 457-73-59 · termoomsk@mail.ru · доставка по России ·
   <a href="../index.html#catalog">каталог</a> · <a href="../documents.html">документы и сертификаты</a>
 </div>
+
+<script>
+/* «Поделиться»: на телефоне — системное меню (navigator.share), на компьютере — копирование.
+   Порядок важен: navigator.share есть только в https и только в мобильных браузерах,
+   поэтому сначала пробуем его, потом буфер обмена, потом prompt как последний вариант. */
+function поделиться(кнопка){
+  var адрес = 'https://termoomsk-gif.github.io/ogon-truba-diler/tovar/pg-50.html';
+  var заголовок = document.title;
+  var было = кнопка.textContent;
+  function сказали(текст){
+    кнопка.textContent = текст;
+    setTimeout(function(){ кнопка.textContent = было; }, 1800);
+  }
+  if (navigator.share) {
+    navigator.share({ title: заголовок, text: заголовок, url: адрес })
+      .catch(function(){});            // пользователь закрыл меню — это нормально, не ругаемся
+    return;
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(адрес).then(function(){ сказали('Ссылка скопирована ✓'); },
+      function(){ window.prompt('Скопируйте ссылку:', адрес); });
+    return;
+  }
+  window.prompt('Скопируйте ссылку:', адрес);
+}
+</script>
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
