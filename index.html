@@ -69,12 +69,29 @@
         "addressCountry": "RU"
       },
       "founder": { "@type": "Person", "name": "Юркин Сергей Анатольевич" },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+7 928 457-73-59",
-        "contactType": "sales",
-        "availableLanguage": "Russian"
-      }
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+7 928 457-73-59",
+          "email": "termoomsk@mail.ru",
+          "contactType": "sales",
+          "availableLanguage": "Russian"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+7 902 676-50-28",
+          "email": "firetube2017@yandex.ru",
+          "contactType": "technical support",
+          "name": "Валентин, техподдержка",
+          "availableLanguage": "Russian",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "06:00",
+            "closes": "15:00"
+          }
+        }
+      ]
     }
   ]
 }
@@ -142,6 +159,7 @@
     <div class="row">
       <a class="btn primary" href="#cat" data-scroll data-group="all">Смотреть каталог</a>
       <a class="btn ghost" href="tel:+7 928 457-73-59">📞 +7 928 457-73-59</a>
+      <a class="btn ghost" href="#support" data-scroll>🛠 Техподдержка 8 902 676-50-28</a>
     </div>
     <div class="msgr">
       <span class="lbl">Написать напрямую:</span>
@@ -351,6 +369,33 @@
     регистрации — запросите у менеджера, пришлём актуальные сканы.</div>
 </section>
 
+<section class="wrap" id="support" style="margin:38px auto">
+  <div style="background:#151b23;border:1px solid #232c37;border-radius:14px;padding:26px 24px">
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+      <div style="flex:1 1 340px;min-width:260px">
+        <span class="badge">🛠 ТЕХПОДДЕРЖКА</span>
+        <h2 style="margin:10px 0 6px">Техническая поддержка оборудования «Огонь Труба»</h2>
+        <p style="margin:0;color:#c6ced8;font-size:15px;line-height:1.55">
+          Запуск и настройка котла, регулировка горелки, ошибки автоматики, подбор форсунок и расход топлива,
+          обслуживание. Отвечает <b>Валентин</b> — техническая поддержка производителя.
+        </p>
+        <div style="margin-top:12px;color:#a9b4c0;font-size:14px">
+          ⏱ Режим работы: <b>Пн–Пт с 6:00 до 15:00 МСК</b>. В нерабочее время напишите на почту — ответим в рабочие часы.
+        </div>
+      </div>
+      <div style="flex:0 1 320px;min-width:240px;display:flex;flex-direction:column;gap:10px">
+        <a class="btn primary" href="tel:+79026765028">📞 8 902 676-50-28</a>
+        <a class="btn ghost" href="mailto:firetube2017@yandex.ru?subject=%D0%A2%D0%B5%D1%85%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0%20%C2%AB%D0%9E%D0%B3%D0%BE%D0%BD%D1%8C%20%D0%A2%D1%80%D1%83%D0%B1%D0%B0%C2%BB">✉ firetube2017@yandex.ru</a>
+        <div style="color:#93a0b0;font-size:13px;text-align:center;line-height:1.5">
+          Техподдержка — вопросы по работе оборудования.<br>
+          Продажа, счёт и доставка — менеджер:
+          <a href="tel:+79284577359" style="color:#ff7a18">+7 928 457-73-59</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="cols">
@@ -364,8 +409,11 @@
       <div>
         <h4>Контакты</h4>
         <ul>
-          <li><a class="phone" href="tel:+7 928 457-73-59">+7 928 457-73-59</a></li>
+          <li><a class="phone" href="tel:+7 928 457-73-59">+7 928 457-73-59</a> — продажа, счёт, доставка</li>
           <li><a href="mailto:termoomsk@mail.ru">termoomsk@mail.ru</a></li>
+          <li><b>Техподдержка:</b> <a class="phone" href="tel:+79026765028">8 902 676-50-28</a></li>
+          <li><a href="mailto:firetube2017@yandex.ru">firetube2017@yandex.ru</a></li>
+          <li>Пн–Пт с 6:00 до 15:00 МСК (техподдержка)</li>
           <li>г. Москва, Россия · доставка по всей стране</li>
         </ul>
       </div>
@@ -400,7 +448,7 @@
       <a class="max" href="https://max.ru/se14597297_biz" target="_blank" rel="noopener">💬 Канал в MAX</a>
       <a class="rt" href="https://rutube.ru/channel/54455977" target="_blank" rel="noopener">▶️ RuTube-канал</a>
     </div>
-    <div class="note">Официальный дилер ООО «Огонь Труба». Цены в каталоге ориентировочные — уточняйте актуальные у менеджера. Заказы и оплата оформляются от имени производителя «Огонь Труба». ☎ +7 928 457-73-59 · termoomsk@mail.ru · г. Москва, доставка по России.</div>
+    <div class="note">Официальный дилер ООО «Огонь Труба». Цены в каталоге ориентировочные — уточняйте актуальные у менеджера. Заказы и оплата оформляются от имени производителя «Огонь Труба». ☎ Продажа и заказы: +7 928 457-73-59 · termoomsk@mail.ru · 🛠 Техподдержка: 8 902 676-50-28 (Пн–Пт 6:00–15:00 МСК) · firetube2017@yandex.ru · г. Москва, доставка по России.</div>
   </div>
 </footer>
 
